@@ -3,9 +3,9 @@
 ![Circus Sideshow (Parade de cirque) by Georges Seurat](images/cover_seurat_circus_sideshow.jpg)*Georges Seurat, Circus Sideshow (Parade de cirque), 1887–88. The Metropolitan Museum of Art, New York, Bequest of Stephen C. Clark, 1960. Public domain, via [The Met Open Access](https://www.metmuseum.org/art/collection/search/437654).*
 
 **Authors:**\
-**Writing:** Amatah Alkarım ALZOUR¹, Gülizar HOCAOĞLU¹, Zeynep İdil ŞEKER¹\
-**Review & Editing:** Zülal SEKBAN¹, Deniz KONAK¹✉\
-**Supervision:** Deniz KONAK¹✉, Pınar PİR¹
+**Writing:** [Amatah Alkarım ALZOUR](https://github.com/Amata0812)¹, [Gülizar HOCAOĞLU](https://github.com/gulizarhocaoglu)¹, [Zeynep İdil ŞEKER](https://github.com/idilseker)¹\
+**Review & Editing:** [Zülal SEKBAN](https://github.com/zulalsekban)¹, [Deniz KONAK](https://github.com/konakd)¹✉\
+**Supervision:** [Deniz KONAK](https://github.com/konakd)¹✉, Pınar PİR¹
 
 ¹ Department of Bioengineering, Gebze Technical University\
 ✉ Correspondence: [denizkonak\@gtu.edu.tr](mailto:denizkonak@gtu.edu.tr)
